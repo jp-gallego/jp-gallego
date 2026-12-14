@@ -40,7 +40,7 @@ Tous mes rapports sont dans **[Projet-cfc-informaticien](https://github.com/jp-g
    Un poste Windows 10 de référence, généralisé avec Sysprep, capturé puis redéployé avec Clonezilla.  
    <sub>Sysprep · Clonezilla · Windows 10</sub>
 
-Autres projets : [Site web GIT Pen (HTML/CSS/JS)](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Site-web-GIT-Pen) · [Réseau GNS3 avec DHCP](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Reseau-GNS3-routage-DHCP) · [Poste partagé (NTFS)](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-2-Poste-multi-utilisateurs) · [Windows et Ubuntu par clé USB](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Installation-Windows-Ubuntu-cle-USB) · [Windows 11 sur VMware](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Installation-Windows-11-VMware) · [Mise en service d'un poste](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-1-Mise-en-service-poste) · [Migration d'un poste](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-3-Migration-poste) · [Dépannage d'une carte réseau](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-4-Depannage-poste)
+Autres projets : [Comparatif d'hyperviseurs pour un client](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Comparatif-hyperviseurs) · [Migration P2V d'un serveur](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Migration-P2V) · [Diagnostic d'une panne réseau](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Diagnostic-panne-reseau) · [Labo réseau isolé](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Labo-reseau-isole) · [Site web GIT Pen (HTML/CSS/JS)](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Site-web-GIT-Pen) · [Réseau GNS3 avec DHCP](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Reseau-GNS3-routage-DHCP) · [Poste partagé (NTFS)](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-2-Poste-multi-utilisateurs) · [Windows et Ubuntu par clé USB](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Installation-Windows-Ubuntu-cle-USB) · [Windows 11 sur VMware](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Installation-Windows-11-VMware) · [Mise en service d'un poste](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-1-Mise-en-service-poste) · [Migration d'un poste](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-3-Migration-poste) · [Dépannage d'une carte réseau](https://github.com/jp-gallego/Projet-cfc-informaticien/tree/main/Projet-4-Depannage-poste)
 
 ## Parcours
 
@@ -54,7 +54,7 @@ Autres projets : [Site web GIT Pen (HTML/CSS/JS)](https://github.com/jp-gallego/
 ## Compétences
 
 **Systèmes** : Windows 10 / 11, Ubuntu, PowerShell, comptes et droits NTFS, Sysprep, Clonezilla  
-**Virtualisation** : VMware Workstation, ESXi 8, vCenter, snapshots et plan de reprise  
+**Virtualisation** : VMware Workstation, VirtualBox, ESXi 8, vCenter, snapshots et plan de reprise, migration P2V  
 **Réseau** : GNS3, Cisco IOS, adressage IP et VLSM, DHCP, routage statique, NAT, ACL, VLAN, SSH  
 **Terrain** : câblage CAT 6/7, fibre optique, prises et racks, tests de liaison  
 **Langues** : français et espagnol (langues maternelles), anglais (A2)
